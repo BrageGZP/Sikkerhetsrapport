@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-11-28T19:49:49Z",
+  "generated_at": "2026-11-29T12:45:00Z",
   "next_update_utc": "04:00 UTC (tomorrow)",
   "sections": {
     "nyheter": [
+      {
+        "title": "Russian Mediterranean Convoy Turns Back, Cryptographic Gear Abandoned",
+        "url": "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/",
+        "published": "2026-11-29T12:39:36Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "A Russian Mediterranean convoy escorted by frigate Admiral Golovko has turned back after the Benghazi strike, with cryptographic gear left unrecovered.\nThe post Russian Mediterranean Convoy Turns Back, Cryptographic Gear Abandoned appeared first on Naval News.",
+        "image_url": "",
+        "section": "nyheter"
+      },
+      {
+        "title": "Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm",
+        "url": "https://www.navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm/",
+        "published": "2026-11-29T08:39:03Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "The Russian Navy has commissioned the Yasen-M submarine Perm at Sevmash, the first Project 885M boat built to fire 3M22 Tsirkon hypersonic missiles.\nThe post Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm appeared first on Naval News.",
+        "image_url": "https://www.navalnews.com/wp-content/uploads/2019/12/Severodvinsk-project-885-Yasen-submarine-SSN-launching-Kalibr-cruise-missile.jpg",
+        "section": "nyheter"
+      },
       {
         "title": "Stark Unveils Vanta 24 USV to Bolster Baltic Undersea Security",
         "url": "https://www.navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security/",
@@ -91,26 +111,6 @@
         "language": "en",
         "summary": "The French Navy trained with the Philippine Coast Guard’s ex-Taiwanese patrol cutter BRP Sarangani and frigate BRP Diego Silang in the Sulu Sea.\nThe post French Navy Trains with Philippine Coast Guard Ship from Taiwan appeared first on Naval News.",
         "image_url": "https://www.navalnews.com/wp-content/uploads/2026/11/image-3.png",
-        "section": "nyheter"
-      },
-      {
-        "title": "Indonesian Navy Takes Delivery of 58-Knot Missile-Capable USV",
-        "url": "https://www.navalnews.com/naval-news/2026/11/indonesian-navy-ksr-x33-missile-usv/",
-        "published": "2026-11-26T00:29:00Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "North Sea Boats has delivered the first Indonesian Navy KSR X33, a 58-knot missile-capable USV commissioned as Patkamla Geledek, for coastal defence.\nThe post Indonesian Navy Takes Delivery of 58-Knot Missile-Capable USV appeared first on Naval News.",
-        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/11/KSR-X33-Patkamla-Geledek-Delivery-Ceremony.-North-Sea-Boats-picture.jpeg",
-        "section": "nyheter"
-      },
-      {
-        "title": "Australia Receives First Virginia-Class Submarine Simulator at HMAS Stirling",
-        "url": "https://www.navalnews.com/naval-news/2026/11/australia-first-virginia-class-submarine-simulator-hmas-stirling/",
-        "published": "2026-11-25T20:45:58Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "Australia has received its first Virginia-class submarine training systems, including the VSCOT ship control simulator, at HMAS Stirling under AUKUS.\nThe post Australia Receives First Virginia-Class Submarine Simulator at HMAS Stirling appeared first on Naval News.",
-        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/11/AUKUS-training-2-scaled.jpg",
         "section": "nyheter"
       },
       {
@@ -342,26 +342,6 @@
         "source": "Kystverket.no",
         "language": "no",
         "summary": "Kystverket har inngått kontrakt med AF Decom AS om riving av 18 bygningar i og ved anleggsområda...",
-        "image_url": "",
-        "section": "regelverk"
-      },
-      {
-        "title": "Kyst- og havnekonferansen 30. september og 1. oktober - streames her",
-        "url": "https://www.kystverket.no/om-kystverket/arrangementer/kyst--og-havnekonferansen/",
-        "published": "2026-09-30T08:00:15Z",
-        "source": "Kystverket.no",
-        "language": "no",
-        "summary": "",
-        "image_url": "",
-        "section": "regelverk"
-      },
-      {
-        "title": "Styrker den nordiske beredskapen",
-        "url": "https://www.kystverket.no/nyheter/styrker-den-nordiske-beredskapen/",
-        "published": "2026-09-30T07:28:52Z",
-        "source": "Kystverket.no",
-        "language": "no",
-        "summary": "I september samlet Kystverket en rekke naboland i Horten for å øve på nødlossing av havarister og...",
         "image_url": "",
         "section": "regelverk"
       }

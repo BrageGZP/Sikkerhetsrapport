@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:36:42Z",
+  "generated_at": "2026-12-05T12:45:38Z",
   "next_update_utc": "04:00 UTC (tomorrow)",
   "sections": {
     "nyheter": [
@@ -141,16 +141,6 @@
         "language": "en",
         "summary": "On December 2nd 2026, Naval Group and ASMAR signed a Memorandum of Understanding (MoU) to extend their collaboration into the field of naval autonomous systems, building on their long-standing partnership and complementary expertise.&#160; Naval Group press release &#160;This agreement marks a new milestone in the long-standing partnership between Naval Group and ASMAR, extending their cooperation ...\nThe post Naval Group and ASMAR sign MoU to collaborate on naval autonomous systems  appeared fi",
         "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/ima_8be6e99-scaled.jpeg",
-        "section": "nyheter"
-      },
-      {
-        "title": "French Navy FREMM Frigate Languedoc Conducts Live Aster 15 Firing",
-        "url": "https://www.navalnews.com/naval-news/2026/12/french-navy-fremm-languedoc-aster-15-firing/",
-        "published": "2026-12-03T14:03:09Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "French Navy FREMM frigate Languedoc fired an Aster 15 missile against a complex aerial target off southern France on December 1, 2026.\nThe post French Navy FREMM Frigate Languedoc Conducts Live Aster 15 Firing appeared first on Naval News.",
-        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/DGA-Mirach-100.jpg",
         "section": "nyheter"
       },
       {
@@ -377,6 +367,16 @@
       }
     ],
     "rov_teknologi": [
+      {
+        "title": "Video: Kership Unveils SV70 DC Drone Carrier",
+        "url": "https://www.navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier/",
+        "published": "2026-12-05T09:37:16Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "French shipbuilder Kership unveiled its new SV70 DC (Drone Carrier) design during Euronaval 2026 in Paris, adapting the proven hull of the French Navy’s Loire-class offshore support vessels into a dedicated mothership for mine warfare, seabed warfare, and maritime surveillance. Based in Concarneau, Brittany, Kership (a joint venture between Piriou and Naval Group) developed the ...\nThe post Video: Kership Unveils SV70 DC Drone Carrier appeared first on Naval News.",
+        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/Kership-Unveils-SV70-DC-Drone-Carrier-1.jpg",
+        "section": "rov_teknologi"
+      },
       {
         "title": "UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans",
         "url": "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans/",

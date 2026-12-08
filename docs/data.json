@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-08T01:44:01Z",
-  "next_update_utc": "04:00 UTC",
+  "generated_at": "2026-12-08T14:59:30Z",
+  "next_update_utc": "04:00 UTC (tomorrow)",
   "sections": {
     "nyheter": [
+      {
+        "title": "U.S. Navy Tests Adaptable Deck Launcher with ESSM at China Lake",
+        "url": "https://www.navalnews.com/naval-news/2026/12/u-s-navy-tests-adaptable-deck-launcher-with-essm-at-china-lake/",
+        "published": "2026-12-08T10:34:08Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "The U.S. Navy tested BAE Systems' Adaptable Deck Launcher with ESSM at China Lake to replace MK 29 launchers on aircraft carriers and amphibious ships.\nThe post U.S. Navy Tests Adaptable Deck Launcher with ESSM at China Lake appeared first on Naval News.",
+        "image_url": "https://www.youtube.com/embed/92wflwChho0",
+        "section": "nyheter"
+      },
       {
         "title": "Navy Promises to Recover More Killed in Pearl Harbor Attack, IDs 2 USS Arizona Sailors",
         "url": "https://news.usni.org/2026/12/07/navy-promises-to-recover-more-killed-in-pearl-harbor-attack-ids-2-uss-arizona-sailors",
@@ -114,16 +124,6 @@
         "section": "nyheter"
       },
       {
-        "title": "VCNO Kilby retires amid pending Skillman nomination in the Senate",
-        "url": "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/",
-        "published": "2026-12-04T19:34:09Z",
-        "source": "Breaking Defense",
-        "language": "en",
-        "summary": "Kilby has served as the vice chief of naval operations since January 2024.",
-        "image_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/05/9019206-1024x683.jpg",
-        "section": "nyheter"
-      },
-      {
         "title": "USNI News Western Pacific Pulse: Dec. 4, 2026",
         "url": "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026",
         "published": "2026-12-04T19:31:27Z",
@@ -141,26 +141,6 @@
         "language": "en",
         "summary": "A previous version of this story has been updated to correct that Vice Adm. Michael Wosje will handle some of the VCNO duties in the interim.   Vice Chief of Naval Operations Adm. James Kilby retired on Friday, vacating the sea service’s second-highest officer position.  Kilby retired during a ceremony held at Joint Base Myer-Henderson Hall in Arlington, Va., after 44 years of naval service.  Kilby, a 1986 graduate of the U.S. Naval Academy, has held the position of VCNO since Jan. 5, 2024. Kilb",
         "image_url": "https://news.usni.org/wp-content/uploads/2026/12/9870208-scaled.jpg",
-        "section": "nyheter"
-      },
-      {
-        "title": "France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet",
-        "url": "https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet/",
-        "published": "2026-12-04T14:49:52Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "France, the UK, and 17 partner nations agreed in Paris to step up naval boardings, UNCLOS inspections, and insurance checks on Russia’s shadow fleet.\nThe post France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet appeared first on Naval News.",
-        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/06/2-NavNews-Russ-shdw-intercept-CC-MoD-26-scaled.jpg",
-        "section": "nyheter"
-      },
-      {
-        "title": "Turkish Navy Conducts SIPER-1D Qualification Firing from TCG İstanbul",
-        "url": "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul/",
-        "published": "2026-12-04T14:02:27Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "The Turkish Navy has conducted a test and qualification firing of the SIPER-1D long-range surface-to-air missile from TCG İstanbul\nThe post Turkish Navy Conducts SIPER-1D Qualification Firing from TCG İstanbul appeared first on Naval News.",
-        "image_url": "https://www.navalnews.com/wp-content/uploads/2024/03/midlas-2.png",
         "section": "nyheter"
       },
       {
@@ -358,6 +338,26 @@
     ],
     "rov_teknologi": [
       {
+        "title": "UK Royal Navy Readies Project ‘Mako’ Autonomous Mine Neutralisation System for Deployment",
+        "url": "https://www.navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm/",
+        "published": "2026-12-08T10:51:51Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "The UK Royal Navy has demonstrated Project Mako, a rapidly fielded autonomous mine neutralisation system pairing Vahana USVs with Rovtech Valor ROVs.\nThe post UK Royal Navy Readies Project ‘Mako’ Autonomous Mine Neutralisation System for Deployment appeared first on Naval News.",
+        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/NN-RN-Valor-MCM-hybrid-2-CC-MoD-26-scaled.jpg",
+        "section": "rov_teknologi"
+      },
+      {
+        "title": "Belgian Navy’s 3rd rMCM Vessel Brugge Completes First Sea Trials",
+        "url": "https://www.navalnews.com/naval-news/2026/12/belgian-navys-3rd-rmcm-vessel-brugge-completes-first-sea-trials/",
+        "published": "2026-12-08T09:41:44Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "Belgian Navy rMCM vessel Brugge (M942) completed four days of initial sea trials off Concarneau on 26 November 2026 ahead of planned June 2027 delivery.\nThe post Belgian Navy’s 3rd rMCM Vessel Brugge Completes First Sea Trials appeared first on Naval News.",
+        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/HYsCCWoXMAAptMa.jpeg",
+        "section": "rov_teknologi"
+      },
+      {
         "title": "Video: Kership Unveils SV70 DC Drone Carrier",
         "url": "https://www.navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier/",
         "published": "2026-12-05T09:37:16Z",
@@ -365,16 +365,6 @@
         "language": "en",
         "summary": "French shipbuilder Kership unveiled its new SV70 DC (Drone Carrier) design during Euronaval 2026 in Paris, adapting the proven hull of the French Navy’s Loire-class offshore support vessels into a dedicated mothership for mine warfare, seabed warfare, and maritime surveillance. Based in Concarneau, Brittany, Kership (a joint venture between Piriou and Naval Group) developed the ...\nThe post Video: Kership Unveils SV70 DC Drone Carrier appeared first on Naval News.",
         "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/Kership-Unveils-SV70-DC-Drone-Carrier-1.jpg",
-        "section": "rov_teknologi"
-      },
-      {
-        "title": "UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans",
-        "url": "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans/",
-        "published": "2026-12-04T12:55:37Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "Norway selects Leonardo UK’s AW101 for future anti-submarine warfare operations as London and Oslo advance plans for a combined 13-ship Type 26 frigate fleet, expanded Royal Marines presence, and High North maritime autonomy. The United Kingdom and Norway have unveiled a major expansion of bilateral naval and defense cooperation to counter Russian submarine activity in ...\nThe post UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans appeared first on Naval News.",
-        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/vlcsnap-2026-12-04-13h51m44s776.png",
         "section": "rov_teknologi"
       },
       {

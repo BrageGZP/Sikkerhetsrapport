@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T19:03:45Z",
-  "next_update_utc": "04:00 UTC (tomorrow)",
+  "generated_at": "2026-12-13T04:11:34Z",
+  "next_update_utc": "12:00 UTC",
   "sections": {
     "nyheter": [
       {
@@ -328,6 +328,16 @@
     ],
     "rov_teknologi": [
       {
+        "title": "USS Montana Operates Torpedo-Tube Launched TETRA ROV in Western Pacific",
+        "url": "https://www.navalnews.com/naval-news/2026/12/uss-montana-operates-tetra-rov-western-pacific/",
+        "published": "2026-12-12T20:52:55Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "The Virginia-class fast-attack submarine launched and recovered the real-time controlled TETRA remotely operated vehicle while submerged to expand undersea domain awareness. U.S. Navy press release Virginia-class fast-attack submarine USS Montana (SSN 794) integrated and conducted operations with the TETRA remotely operated vehicle (ROV) capability during the submarine’s first deployment to the Western Pacific, which concluded ...\nThe post USS Montana Operates Torpedo-Tube Launched TETRA ROV in ",
+        "image_url": "",
+        "section": "rov_teknologi"
+      },
+      {
         "title": "The US Navy has a shipbuilding problem. Here’s how to start fixing it.",
         "url": "https://breakingdefense.com/2026/12/the-us-navy-has-a-shipbuilding-problem-heres-how-to-start-fixing-it/",
         "published": "2026-12-10T18:24:25Z",
@@ -345,16 +355,6 @@
         "language": "en",
         "summary": "Greek company MARESCO unveiled its MAR-01 multi-mission autonomous underwater vehicle (AUV) at EURONAVAL 2026, marking the first public presentation of the domestically developed system. MARESCO has completed the development and construction of the MAR-01 and is currently conducting sea trials, which the company describes as highly successful. The vehicle attracted interest from visitors and industry ...\nThe post MARESCO Unveils MAR-01, Greece&#8217;s First Domestically Developed AUV appeared fi",
         "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/C0017-2.jpg",
-        "section": "rov_teknologi"
-      },
-      {
-        "title": "ASELSAN Scales Up Serial Production of KILIÇ Autonomous Underwater Vehicles",
-        "url": "https://www.navalnews.com/naval-news/2026/12/aselsan-kilic-autonomous-underwater-vehicle/",
-        "published": "2026-12-10T07:52:49Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "Serial production of ASELSAN’s KILIÇ autonomous underwater vehicle family is in full swing, with multiple vehicles rolling off the production line.&#160; ASELSAN press release Turkish Naval Forces Commander Admiral Ercüment Tatlıoğlu visited ASELSAN to review the company’s naval systems and capabilities, and the visit highlighted ASELSAN’s growing production capacity for autonomous naval systems, with multiple ...\nThe post ASELSAN Scales Up Serial Production of KILIÇ Autonomous Underwater Vehicl",
-        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/06/Aselsan-Kilic-Kamikaze-Drone.jpg",
         "section": "rov_teknologi"
       },
       {

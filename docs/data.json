@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-13T04:11:34Z",
-  "next_update_utc": "12:00 UTC",
+  "generated_at": "2026-12-13T18:35:58Z",
+  "next_update_utc": "04:00 UTC (tomorrow)",
   "sections": {
     "nyheter": [
+      {
+        "title": "Norway Advances Procurement of New Standardized Vessels",
+        "url": "https://www.navalnews.com/naval-news/2026/12/norway-advances-procurement-of-new-standardized-vessels/",
+        "published": "2026-12-13T08:55:43Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "The deadline for applying for prequalification for the competition to build new ocean-going standardized vessels for the Norwegian Armed Forces has now expired. The Norwegian Defence Materiel Administration (FMA) has received several applications and is now starting to assess which suppliers qualify for the further competition. Norwegian Defence Materiel Administration press release The deadline for ...\nThe post Norway Advances Procurement of New Standardized Vessels appeared first on Naval News",
+        "image_url": "",
+        "section": "nyheter"
+      },
       {
         "title": "Japan Completes Type 12 Anti-Ship Missile Firing Tests Near Iwo Jima",
         "url": "https://www.navalnews.com/naval-news/2026/12/japan-completes-ship-launched-upgraded-type-12-tests/",
@@ -345,16 +355,6 @@
         "language": "en",
         "summary": "Mark Esper, Christine Fox and Kenneth Braithwaite write in this new op-ed that there are key ways the US needs to improve its shipbuilding plans.",
         "image_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/11/231108_DVIDS_submarine_construction_820194-e1699443296744-1024x577.jpg",
-        "section": "rov_teknologi"
-      },
-      {
-        "title": "MARESCO Unveils MAR-01, Greece’s First Domestically Developed AUV",
-        "url": "https://www.navalnews.com/naval-news/2026/12/maresco-unveils-mar-01-greeces-first-domestically-developed-auv/",
-        "published": "2026-12-10T08:26:04Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "Greek company MARESCO unveiled its MAR-01 multi-mission autonomous underwater vehicle (AUV) at EURONAVAL 2026, marking the first public presentation of the domestically developed system. MARESCO has completed the development and construction of the MAR-01 and is currently conducting sea trials, which the company describes as highly successful. The vehicle attracted interest from visitors and industry ...\nThe post MARESCO Unveils MAR-01, Greece&#8217;s First Domestically Developed AUV appeared fi",
-        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/C0017-2.jpg",
         "section": "rov_teknologi"
       },
       {

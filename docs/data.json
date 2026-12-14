@@ -1,8 +1,58 @@
 {
-  "generated_at": "2026-12-14T03:36:54Z",
-  "next_update_utc": "04:00 UTC",
+  "generated_at": "2026-12-14T20:09:52Z",
+  "next_update_utc": "04:00 UTC (tomorrow)",
   "sections": {
     "nyheter": [
+      {
+        "title": "USNI News Fleet and Marine Tracker: Dec. 14, 2026",
+        "url": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026",
+        "published": "2026-12-14T19:00:33Z",
+        "source": "USNI News",
+        "language": "en",
+        "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 14, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship. In Japan USS Tripoli (LHA-7) is in port in Sasebo, Japan. Aircraft carrier USS George Washington (CVN-73) returned Saturday to Yokosuka, Japan, completing a 7-month patrol. Carrier Strike G",
+        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/FT_12_14_26-1.jpg",
+        "section": "nyheter"
+      },
+      {
+        "title": "From Air Force One to Navy shipyards: A look at Rep. Joe Courtney’s congressional agenda",
+        "url": "https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda/",
+        "published": "2026-12-14T17:16:49Z",
+        "source": "Breaking Defense",
+        "language": "en",
+        "summary": "The Connecticut Democrat discusses opportunities for greater Pentagon oversight and expanding the Navy’s repair and maintenance capacity.",
+        "image_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/CRU47-pb2-1024x576.png",
+        "section": "nyheter"
+      },
+      {
+        "title": "Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway",
+        "url": "https://news.usni.org/2026/12/14/royal-navy-carrier-queen-elizabeth-wraps-up-3-month-underway",
+        "published": "2026-12-14T16:59:58Z",
+        "source": "USNI News",
+        "language": "en",
+        "summary": "Royal Navy aircraft carrier HMS Queen Elizabeth (R08) returned home to Portsmouth on Friday, wrapping up a three-month training period in preparation to lead the U.K. Carrier Strike Group in 2027.  Queen Elizabeth is slated to take over as the flagship of the U.K. CSG in late 2027. The Royal Navy splits its two carriers with one assigned as the high readiness carrier that leads the CSG while the other undertakes a maintenance period. HMS Prince of Wales (R08), the current flagship of the U.K. CS",
+        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/A-loadmaster-on-an-Osprey-admires-the-view-of-HM.webp",
+        "section": "nyheter"
+      },
+      {
+        "title": "Saab delivers first Combat Boat 90 CX to Sweden",
+        "url": "https://www.navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden/",
+        "published": "2026-12-14T13:20:40Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "Saab has delivered the first CB90 CX combat boat to Sweden’s FMV, initiating deliveries of 36 Combat Boat 90 HM vessels for Amphibious Battalion 2030.\nThe post Saab delivers first Combat Boat 90 CX to Sweden appeared first on Naval News.",
+        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/Saab-delivers-first-Combat-Boat-90-CX-to-Sweden-2-scaled.jpg",
+        "section": "nyheter"
+      },
+      {
+        "title": "Japan’s JS Izumo Shows Redesigned Bow for F-35B Operations",
+        "url": "https://www.navalnews.com/naval-news/2026/12/japan-js-izumo-redesigned-bow-f-35b-operations/",
+        "published": "2026-12-14T08:57:47Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "Japan’s JS Izumo (DDH-183) displays its squared-off flight deck bow at JMU Isogo during phase-two F-35B conversion, alongside a second ASEV hull block.\nThe post Japan&#8217;s JS Izumo Shows Redesigned Bow for F-35B Operations appeared first on Naval News.",
+        "image_url": "https://www.youtube.com/embed/UsLGmmEn4Dw",
+        "section": "nyheter"
+      },
       {
         "title": "Norway Advances Procurement of New Standardized Vessels",
         "url": "https://www.navalnews.com/naval-news/2026/12/norway-advances-procurement-of-new-standardized-vessels/",
@@ -31,16 +81,6 @@
         "language": "en",
         "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week.  In the Pacific Ocean Aircraft carrier USS George Washington (CVN-73) with embarked Carrier Air Wing (CVW) 5 was sailing through the Pacific Ocean south of Japan on Friday. GW is due to return to its homeport of Commander Fleet Activities Yokosuka in the coming days following a near seven-month deployment. The carrier has been conducting drills with Japan Maritime Self Defense Force (JMSDF",
         "image_url": "https://news.usni.org/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-1.09.25-PM.png",
-        "section": "nyheter"
-      },
-      {
-        "title": "Replacing Trump-class battleships with destroyers would save $66 billion: CBO",
-        "url": "https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/",
-        "published": "2026-12-11T15:02:41Z",
-        "source": "Defense News",
-        "language": "en",
-        "summary": "The Navy could buy three next-generation destroyers for the price of one Trump-class battleship, congressional budget analysts said Thursday.",
-        "image_url": "https://one.sightlinemg.com/wp-content/uploads/2026/09/GettyImages-2253191070.jpg.jpg",
         "section": "nyheter"
       },
       {
@@ -74,26 +114,6 @@
         "section": "nyheter"
       },
       {
-        "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
-        "url": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
-        "published": "2026-12-10T19:41:56Z",
-        "source": "Defense News",
-        "language": "en",
-        "summary": "Adm. Daryl Caudle announced the formation of the U.S. 9th Fleet, which will oversee ballistic missile submarines, E-6B Mercury aircraft and facilities and bases in charge of communication with the nuclear fleet.",
-        "image_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/uss-nebraska.jpg",
-        "section": "nyheter"
-      },
-      {
-        "title": "Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney",
-        "url": "https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney/",
-        "published": "2026-12-10T19:24:41Z",
-        "source": "Breaking Defense",
-        "language": "en",
-        "summary": "The Connecticut Democrat sees government equity stakes in the defense industry becoming a key oversight issue for the next Congress.",
-        "image_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/CRU46-pb-1024x576.png",
-        "section": "nyheter"
-      },
-      {
         "title": "CNO Caudle Announces Creation of U.S. 9th Fleet",
         "url": "https://news.usni.org/2026/12/10/cno-caudle-announces-creation-of-u-s-9th-fleet",
         "published": "2026-12-10T17:00:40Z",
@@ -111,26 +131,6 @@
         "language": "en",
         "summary": "The Republic of China Air Force (ROCAF) held a handover ceremony for its first two MQ-9B SeaGuardian unmanned aerial vehicles at Hualien Air Base on December 8, 2026. Training, maintenance preparations and system integration will continue as the service works towards operational fielding. The ceremony was presided over by the air force commander and attended ...\nThe post Taiwan Receives First Two MQ-9B SeaGuardian UAVs appeared first on Naval News.",
         "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/taiwan-mq-9b-seaguardian-uav-handover2.jpeg",
-        "section": "nyheter"
-      },
-      {
-        "title": "Europe’s MMPC Patrol Corvette Enters Stage 2 Development",
-        "url": "https://www.navalnews.com/naval-news/2026/12/mmpc-patrol-corvette-stage-2-development/",
-        "published": "2026-12-10T14:32:52Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "OCCAR signs Stage 2 contracts with Navantia, Fincantieri, Naval Group, and Hydrus to advance detailed design for Europe’s MMPC patrol corvette.\nThe post Europe’s MMPC Patrol Corvette Enters Stage 2 Development appeared first on Naval News.",
-        "image_url": "https://www.youtube.com/embed/xNfjpfJmE7Q",
-        "section": "nyheter"
-      },
-      {
-        "title": "Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines",
-        "url": "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines/",
-        "published": "2026-12-10T08:41:49Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "Hanwha Ocean, Lockheed Martin, and ONEX signed a trilateral agreement to support future Hellenic Navy submarine requirements and local MRO in Greece.\nThe post Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines appeared first on Naval News.",
-        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/Press-Release-Photo_LM_HO_ONEX_1210.jpg",
         "section": "nyheter"
       },
       {
@@ -181,16 +181,6 @@
         "language": "en",
         "summary": "This post has been updated with additional information on the sail away. Guided-missile destroyer USS Zumwalt (DDG-1000) has sailed away from HII Ingalls Shipbuilding more than three years after arriving at the Mississippi shipyard for upgrades, USNI News has learned. A Navy spokesperson confirmed the guided-missile destroyer had completed its repair period at the yard and was underway. “USS Zumwalt (DDG-1000) departed Pascagoula, Miss., following completion of major modernization availability a",
         "image_url": "https://news.usni.org/wp-content/uploads/2026/12/featured_Zumwalt_Trials_CPS_4432f715ac-scaled.jpeg",
-        "section": "nyheter"
-      },
-      {
-        "title": "USNI News Fleet and Marine Tracker: Dec. 7, 2026",
-        "url": "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026",
-        "published": "2026-12-07T18:20:03Z",
-        "source": "USNI News",
-        "language": "en",
-        "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 7, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship. Total Battle Force Deployed Underway 286 (USS 228, USNS 58) 101 (USS 72, USNS 29) (46 FDNF, 55 Rotational) 79 (61 Deployed, 18 Local) In Japan USS Tripoli (LHA-7) is in port in Sasebo, Japan",
-        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/FT_12_07_26.jpg",
         "section": "nyheter"
       }
     ],
@@ -338,6 +328,16 @@
     ],
     "rov_teknologi": [
       {
+        "title": "SCHOTTEL SPJ-S: Compact auxiliary thruster for precise manoeuvring in underwater operations",
+        "url": "https://www.navalnews.com/naval-news/2026/12/schottel-spj-s-submersible-auxiliary-thruster/",
+        "published": "2026-12-14T09:31:35Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "With the SCHOTTEL PumpJet Submersible SPJ-S, SCHOTTEL expands its portfolio with a submersible auxiliary thruster designed for manned and unmanned underwater vehicles. The compact SPJ-S has been specifically developed for demanding civil and military subsurface applications where precise manoeuvring, high availability and compact installation are essential. Sponsored by Proven PumpJet principle for deepwater applications The ...\nThe post SCHOTTEL SPJ-S: Compact auxiliary thruster for precise man",
+        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/Schottel_Logo.jpg",
+        "section": "rov_teknologi"
+      },
+      {
         "title": "USS Montana Operates Torpedo-Tube Launched TETRA ROV in Western Pacific",
         "url": "https://www.navalnews.com/naval-news/2026/12/uss-montana-operates-tetra-rov-western-pacific/",
         "published": "2026-12-12T20:52:55Z",
@@ -345,16 +345,6 @@
         "language": "en",
         "summary": "The Virginia-class fast-attack submarine launched and recovered the real-time controlled TETRA remotely operated vehicle while submerged to expand undersea domain awareness. U.S. Navy press release Virginia-class fast-attack submarine USS Montana (SSN 794) integrated and conducted operations with the TETRA remotely operated vehicle (ROV) capability during the submarine’s first deployment to the Western Pacific, which concluded ...\nThe post USS Montana Operates Torpedo-Tube Launched TETRA ROV in ",
         "image_url": "",
-        "section": "rov_teknologi"
-      },
-      {
-        "title": "The US Navy has a shipbuilding problem. Here’s how to start fixing it.",
-        "url": "https://breakingdefense.com/2026/12/the-us-navy-has-a-shipbuilding-problem-heres-how-to-start-fixing-it/",
-        "published": "2026-12-10T18:24:25Z",
-        "source": "Breaking Defense",
-        "language": "en",
-        "summary": "Mark Esper, Christine Fox and Kenneth Braithwaite write in this new op-ed that there are key ways the US needs to improve its shipbuilding plans.",
-        "image_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/11/231108_DVIDS_submarine_construction_820194-e1699443296744-1024x577.jpg",
         "section": "rov_teknologi"
       },
       {
@@ -395,16 +385,6 @@
         "language": "en",
         "summary": "The following is the Dec. 2, 2026, CNO Note – or “C-Note” – to the fleet from Chief of Naval Operations Adm. Daryl Caudle. The “Navy Deterrence Concept” C-Note is the 15th in a series of messages from Caudle to provide guidance and direction to the Navy. From the Report CLASSIFICATION: UNCLASSIFIED FM CNO WASHINGTON DC TO NAVADMIN SUBJ/C-NOte #15: NAVY DETERRENCE CONCEPT// RMKS/1. America faces a pivotal moment. Our adversaries are becoming more capable and increasingly willing to challenge our ",
         "image_url": "",
-        "section": "rov_teknologi"
-      },
-      {
-        "title": "At the Pier, Off the Grid: Carrier John F. Kennedy’s Nuclear Reactors Power Naval Station Norfolk",
-        "url": "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk",
-        "published": "2026-12-01T20:58:26Z",
-        "source": "USNI News",
-        "language": "en",
-        "summary": "ABOARD AIRCRAFT CARRIER JOHN F. KENNEDY — Two months into living at Naval Station Norfolk, the Navy’s newest carrier is already pitching in with the utilities. On Tuesday, the future USS John F. Kennedy (CVN-79) hooked its four massive atomic-powered steam turbines into the grid at the naval base and took over providing electricity from Virginia power company Dominion Energy. For the last 11 months, Naval Station Norfolk, Naval Reactors, the ship’s company aboard JFK, Dominion Energy and other a",
-        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/AM1A3950-scaled.jpg",
         "section": "rov_teknologi"
       }
     ]

@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-16T20:56:25Z",
-  "next_update_utc": "04:00 UTC (tomorrow)",
+  "generated_at": "2026-12-17T10:40:21Z",
+  "next_update_utc": "12:00 UTC",
   "sections": {
     "nyheter": [
+      {
+        "title": "French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron",
+        "url": "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron/",
+        "published": "2026-12-17T07:26:54Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "The French Navy inaugurated Flottille 41F, its first aerial drone squadron, at BAN Hyères on Dec. 15, 2026, to operate S-100, Capa-X, AR3, and U070 UAVs.\nThe post French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron appeared first on Naval News.",
+        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/DSC0395NN.jpg",
+        "section": "nyheter"
+      },
+      {
+        "title": "Australia Taps Austal to Plan Local Build of Eight Mogami-Class Frigates",
+        "url": "https://www.navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning/",
+        "published": "2026-12-17T06:13:19Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "Australia engaged Austal for 12-month SEA3000 planning on eight Mogami-class frigates in Henderson, WA. Onshore build is targeted for the early 2030s.\nThe post Australia Taps Austal to Plan Local Build of Eight Mogami-Class Frigates appeared first on Naval News.",
+        "image_url": "",
+        "section": "nyheter"
+      },
+      {
+        "title": "Senators prepared to work through weekend as NDAA remains unresolved",
+        "url": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
+        "published": "2026-12-17T01:20:54Z",
+        "source": "Defense News",
+        "language": "en",
+        "summary": "Passage of the annual defense budget bill hinges on language that limits funding for the Iran war, Hill staffers said.",
+        "image_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Tillis-2.jpg",
+        "section": "nyheter"
+      },
       {
         "title": "How Congress is tackling the ‘right to repair’ issue",
         "url": "https://breakingdefense.com/2026/12/how-congress-is-tackling-the-right-to-repair-issue/",
@@ -134,26 +164,6 @@
         "section": "nyheter"
       },
       {
-        "title": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets",
-        "url": "https://www.navalnews.com/naval-news/2026/12/us-diu-autonomous-vehicle-orchestrator-winners/",
-        "published": "2026-12-15T11:58:00Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "U.S. DIU selected Anduril, Palantir, and SpaceX for the Autonomous Vehicle Orchestrator contract to command mixed unmanned surface, air, and land fleets.\nThe post Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets appeared first on Naval News.",
-        "image_url": "",
-        "section": "nyheter"
-      },
-      {
-        "title": "Kongsberg’s NSM-SL Submarine Cruise Missile Takes Shape as Spain Assumes Solo Funding",
-        "url": "https://www.navalnews.com/naval-news/2026/12/kongsberg-nsm-sl-submarine-cruise-missile-spain-solo-funding/",
-        "published": "2026-12-15T09:32:13Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "Spain assumes solo funding for Kongsberg’s NSM-SL submarine cruise missile ahead of 2031 S-80 service, with Northrop Grumman building the canister.\nThe post Kongsberg’s NSM-SL Submarine Cruise Missile Takes Shape as Spain Assumes Solo Funding appeared first on Naval News.",
-        "image_url": "https://www.navalnews.com/wp-content/uploads/2025/05/IMG_8046-scaled.jpeg",
-        "section": "nyheter"
-      },
-      {
         "title": "UPDATED: USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit",
         "url": "https://news.usni.org/2026/12/14/uss-zumwalt-now-in-the-eastern-pacific-after-panama-canal-transit",
         "published": "2026-12-14T21:56:25Z",
@@ -201,16 +211,6 @@
         "language": "en",
         "summary": "Chief of Naval Operations Adm. Daryl Caudle announced Thursday that the Navy would stand up a new numbered fleet.  U.S. 9th Fleet, announced in a video released Thursday, will take over the mission of Task Force 114, which includes the tactical control of all of the Ohio-class ballistic missile submarines. Task Force 114, which was commanded by Caudle in 2020, fell under Submarine Group 10.  Task Force 114 was also tasked with conducting submarine-launched ballistic missile test launches and coo",
         "image_url": "https://news.usni.org/wp-content/uploads/2026/12/5514543.jpg",
-        "section": "nyheter"
-      },
-      {
-        "title": "House, Senate Back $60B Navy Shipbuilding Budget in 2027 NDAA, CR Funds New Sub Work",
-        "url": "https://news.usni.org/2026/12/09/house-senate-back-60b-navy-shipbuilding-budget-in-2027-ndaa-cr-funds-new-sub-work",
-        "published": "2026-12-09T21:51:43Z",
-        "source": "USNI News",
-        "language": "en",
-        "summary": "WASHINGTON — The House and Senate are in agreement on a $60 billion shipbuilding budget that supports construction of traditional submarines, destroyers and amphibious warships while punting on unmanned vessel and landing ship medium funding. The bills, released late Tuesday, call for a total of 12 battleforce ships. While the chambers’ bills include multiple differences, the shipbuilding account is the same in the two versions. The respective conference bills released by both the House and Sena",
-        "image_url": "https://news.usni.org/wp-content/uploads/2026/10/AM1A9046-scaled.jpg",
         "section": "nyheter"
       }
     ],

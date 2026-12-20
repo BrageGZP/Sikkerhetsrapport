@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T09:48:13Z",
-  "next_update_utc": "12:00 UTC",
+  "generated_at": "2026-12-20T17:05:53Z",
+  "next_update_utc": "04:00 UTC (tomorrow)",
   "sections": {
     "nyheter": [
       {
@@ -191,16 +191,6 @@
         "language": "en",
         "summary": "On December 17, 2026, BAE Systems was awarded a contract for eight naval gun systems for Sweden&#8217;s new Luleå-class frigates. BAE Systems press release Supporting one of Sweden&#8217;s most significant naval capability investments in decades, the contract from Naval Group is for the delivery of four Bofors 57Mk3 and four Bofors 40Mk4 naval gun systems. ...\nThe post BAE Systems secures naval gun systems contract for Sweden&#8217;s new Luleå-class frigates appeared first on Naval News.",
         "image_url": "https://www.youtube.com/embed/C5kiu32JYxs",
-        "section": "nyheter"
-      },
-      {
-        "title": "French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron",
-        "url": "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron/",
-        "published": "2026-12-17T07:26:54Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "The French Navy inaugurated Flottille 41F, its first aerial drone squadron, at BAN Hyères on Dec. 15, 2026, to operate S-100, Capa-X, AR3, and U070 UAVs.\nThe post French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron appeared first on Naval News.",
-        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/DSC0395NN.jpg",
         "section": "nyheter"
       },
       {
@@ -407,6 +397,16 @@
       }
     ],
     "rov_teknologi": [
+      {
+        "title": "Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving Support Craft",
+        "url": "https://www.navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft/",
+        "published": "2026-12-20T12:58:17Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "The Indian Navy commissioned INS Amini, an Anti-Submarine Warfare Shallow Water Craft (ASW SWC), and DSC A22, a Diving Support Craft (DSC)...\nThe post Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving Support Craft appeared first on Naval News.",
+        "image_url": "https://www.navalnews.com/wp-content/uploads/2025/06/INS-Arnala-infographic.jpg",
+        "section": "rov_teknologi"
+      },
       {
         "title": "American Rheinmetall and Port Tampa Bay Sign MOU for GMF140 Frigate Shipyard",
         "url": "https://www.navalnews.com/naval-news/2026/12/american-rheinmetall-port-tampa-bay-gmf140-frigate-shipyard/",

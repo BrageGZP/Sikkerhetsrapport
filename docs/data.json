@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-20T17:05:53Z",
-  "next_update_utc": "04:00 UTC (tomorrow)",
+  "generated_at": "2026-12-21T11:19:23Z",
+  "next_update_utc": "12:00 UTC",
   "sections": {
     "nyheter": [
+      {
+        "title": "Finland Orders ATMOS Self-Propelled Guns for Coastal Defence",
+        "url": "https://www.navalnews.com/naval-news/2026/12/finland-atmos-155mm-coastal-artillery/",
+        "published": "2026-12-21T09:29:00Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "Finland's ATMOS order from Elbit Systems will replace fixed 130 TK coastal artillery positions with mobile 155 mm wheeled self-propelled howitzers.\nThe post Finland Orders ATMOS Self-Propelled Guns for Coastal Defence appeared first on Naval News.",
+        "image_url": "https://www.navalnews.com/wp-content/uploads/2024/06/FDF-coastal-artillery-130-TK-firing.jpg",
+        "section": "nyheter"
+      },
+      {
+        "title": "Gaining Time at Sea: HAVELSAN’s Approach to Surface Naval Command and Control",
+        "url": "https://www.navalnews.com/naval-news/2026/12/gaining-time-at-sea-havelsans-approach-to-surface-naval-command-and-control/",
+        "published": "2026-12-21T07:21:57Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "A fleet’s ability to act on information at sea is shaped long before deployment, by how its ships, shore systems and unmanned assets are integrated. Sponsored by The first article examined how HAVELSAN brings submarine systems and operational data together to support command decisions. This second instalment turns to surface forces, where the challenge extends ...\nThe post Gaining Time at Sea: HAVELSAN’s Approach to Surface Naval Command and Control appeared first on Naval News.",
+        "image_url": "https://www.navalnews.com/wp-content/uploads/2023/03/havelsan-300x79-1.png",
+        "section": "nyheter"
+      },
       {
         "title": "Canada Names Second Joint Support Ship, Future HMCS Preserver",
         "url": "https://www.navalnews.com/naval-news/2026/12/canada-names-second-jss-future-hmcs-preserver/",
@@ -174,26 +194,6 @@
         "section": "nyheter"
       },
       {
-        "title": "Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year",
-        "url": "https://www.navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion/",
-        "published": "2026-12-17T16:45:08Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "Naval Group has delivered the third of four Defense and Intervention Frigates (FDI HN) to the Hellenic Navy, with all three ships handed over within just one year. The third ship, Formion (F603), was handed over in the initial Standard 1 configuration, as stipulated in the contract, like the lead ship, Kimon (F601). The second ...\nThe post Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year appeared first on Naval News.",
-        "image_url": "https://www.youtube.com/embed/fdslGUmLUYs",
-        "section": "nyheter"
-      },
-      {
-        "title": "BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
-        "url": "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates/",
-        "published": "2026-12-17T12:47:14Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "On December 17, 2026, BAE Systems was awarded a contract for eight naval gun systems for Sweden&#8217;s new Luleå-class frigates. BAE Systems press release Supporting one of Sweden&#8217;s most significant naval capability investments in decades, the contract from Naval Group is for the delivery of four Bofors 57Mk3 and four Bofors 40Mk4 naval gun systems. ...\nThe post BAE Systems secures naval gun systems contract for Sweden&#8217;s new Luleå-class frigates appeared first on Naval News.",
-        "image_url": "https://www.youtube.com/embed/C5kiu32JYxs",
-        "section": "nyheter"
-      },
-      {
         "title": "Kearsarge Amphibious Ready Group, 26th MEU Complete 10-day Integration Training",
         "url": "https://news.usni.org/2026/12/16/kearsarge-amphibious-ready-group-26th-meu-complete-10-day-integration-training",
         "published": "2026-12-16T20:34:59Z",
@@ -265,6 +265,36 @@
       }
     ],
     "regelverk": [
+      {
+        "title": "Ny konkurranse om tilskudd til kommunale fiskerihavner",
+        "url": "https://www.kystverket.no/nyheter/ny-konkurranse-om-tilskudd-til-kommunale-fiskerihavner/",
+        "published": "2026-12-21T10:32:46Z",
+        "source": "Kystverket.no",
+        "language": "no",
+        "summary": "Nå kan kommunene igjen søke om støtte til å utvikle fiskerihavneanleggene sine. Gjennom den...",
+        "image_url": "",
+        "section": "regelverk"
+      },
+      {
+        "title": "Avgifter i 2027",
+        "url": "https://www.kystverket.no/nyheter/avgifter-i-2027/",
+        "published": "2026-12-21T09:17:27Z",
+        "source": "Kystverket.no",
+        "language": "no",
+        "summary": "Nærings- og fiskeridepartementet har fastsatt nye losavgifter og sikkerhetsavgifter fra 1. januar...",
+        "image_url": "",
+        "section": "regelverk"
+      },
+      {
+        "title": "Endringar i tryggingsforskrifta og i forskrift om sikring av hamneanlegg",
+        "url": "https://www.kystverket.no/nyheter/endringar-i-tryggingsforskrifta-og-i-forskrift-om-sikring-av-hamneanlegg/",
+        "published": "2026-12-21T08:53:17Z",
+        "source": "Kystverket.no",
+        "language": "no",
+        "summary": "Det er gjort endringar i tryggingsforskrifta og i forskrift om sikring av hamneanlegg. Endringane...",
+        "image_url": "",
+        "section": "regelverk"
+      },
       {
         "title": "Kontrakt signert for utslippsfri mudring i Drammen havn",
         "url": "https://www.kystverket.no/nyheter/kontrakt-signert-for-utslippsfri-mudring-i-drammen-havn/",

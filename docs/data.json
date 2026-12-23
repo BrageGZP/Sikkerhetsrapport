@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-22T19:01:36Z",
-  "next_update_utc": "04:00 UTC (tomorrow)",
+  "generated_at": "2026-12-23T11:01:15Z",
+  "next_update_utc": "12:00 UTC",
   "sections": {
     "nyheter": [
+      {
+        "title": "Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract",
+        "url": "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/",
+        "published": "2026-12-23T09:37:27Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "DESAN and ECR signed an MoU to pursue a US Navy frigate contract, proposing to build the first two ships in Türkiye before moving work to the US.\nThe post Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract appeared first on Naval News.",
+        "image_url": "",
+        "section": "nyheter"
+      },
       {
         "title": "Taiwanese Frigate Displays New Domestic Vertical Launching System",
         "url": "https://news.usni.org/2026/12/22/taiwanese-frigate-displays-new-domestic-vertical-launching-system",
@@ -191,16 +201,6 @@
         "language": "en",
         "summary": "Finland's ATMOS order from Elbit Systems will replace fixed 130 TK coastal artillery positions with mobile 155 mm wheeled self-propelled howitzers.\nThe post Finland Orders ATMOS Self-Propelled Guns for Coastal Defence appeared first on Naval News.",
         "image_url": "https://www.navalnews.com/wp-content/uploads/2024/06/FDF-coastal-artillery-130-TK-firing.jpg",
-        "section": "nyheter"
-      },
-      {
-        "title": "Gaining Time at Sea: HAVELSAN’s Approach to Surface Naval Command and Control",
-        "url": "https://www.navalnews.com/naval-news/2026/12/gaining-time-at-sea-havelsans-approach-to-surface-naval-command-and-control/",
-        "published": "2026-12-21T07:21:57Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "A fleet’s ability to act on information at sea is shaped long before deployment, by how its ships, shore systems and unmanned assets are integrated. Sponsored by The first article examined how HAVELSAN brings submarine systems and operational data together to support command decisions. This second instalment turns to surface forces, where the challenge extends ...\nThe post Gaining Time at Sea: HAVELSAN’s Approach to Surface Naval Command and Control appeared first on Naval News.",
-        "image_url": "https://www.navalnews.com/wp-content/uploads/2023/03/havelsan-300x79-1.png",
         "section": "nyheter"
       },
       {
@@ -448,6 +448,26 @@
     ],
     "rov_teknologi": [
       {
+        "title": "Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter",
+        "url": "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter/",
+        "published": "2026-12-23T08:50:06Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "Intermarine and Leonardo signed an addendum for a sixth Italian Navy Next-Generation Coastal Minehunter (CNG-C), leaving two options under the 2024 deal.\nThe post Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter appeared first on Naval News.",
+        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/CNG-C.jpg",
+        "section": "rov_teknologi"
+      },
+      {
+        "title": "State clears potential arms sales for Saudi Arabia, Canada, UK",
+        "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
+        "published": "2026-12-22T19:13:55Z",
+        "source": "Breaking Defense",
+        "language": "en",
+        "summary": "Riyadh was approved to buy a $12 billion missile warning satellite constellation, while Ottawa was cleared to buy helicopters, and missile launchers were greenlit for London’s naval vessels.",
+        "image_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/02/Screenshot-2025-02-26-at-12.01.23 PM-e1740589957405-1024x575.png",
+        "section": "rov_teknologi"
+      },
+      {
         "title": "Leidos to Supply More Than 40 Sea Dart UUVs to US Navy",
         "url": "https://www.navalnews.com/naval-news/2026/12/leidos-sea-dart-uuv-production-us-navy/",
         "published": "2026-12-21T14:32:36Z",
@@ -455,16 +475,6 @@
         "language": "en",
         "summary": "Leidos will supply more than 40 Sea Dart unmanned undersea vehicles (UUVs) to the US Navy, with deliveries expected to begin in 2027. In its December 9, 2026 announcement, Leidos said the orders include a $22 million contract with the Defense Logistics Agency. The company didn&#8217;t disclose the combined value of the contracts or the ...\nThe post Leidos to Supply More Than 40 Sea Dart UUVs to US Navy appeared first on Naval News.",
         "image_url": "",
-        "section": "rov_teknologi"
-      },
-      {
-        "title": "Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving Support Craft",
-        "url": "https://www.navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft/",
-        "published": "2026-12-20T12:58:17Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "The Indian Navy commissioned INS Amini, an Anti-Submarine Warfare Shallow Water Craft (ASW SWC), and DSC A22, a Diving Support Craft (DSC)...\nThe post Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving Support Craft appeared first on Naval News.",
-        "image_url": "https://www.navalnews.com/wp-content/uploads/2025/06/INS-Arnala-infographic.jpg",
         "section": "rov_teknologi"
       }
     ]

@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-24T11:02:17Z",
-  "next_update_utc": "12:00 UTC",
+  "generated_at": "2026-12-24T18:34:11Z",
+  "next_update_utc": "04:00 UTC (tomorrow)",
   "sections": {
     "nyheter": [
+      {
+        "title": "EU Funds Continental Development for Corvettes, Unmanned Surface Vessels",
+        "url": "https://news.usni.org/2026/12/24/eu-funds-continental-development-for-corvettes-unmanned-surface-vessels",
+        "published": "2026-12-24T15:02:41Z",
+        "source": "USNI News",
+        "language": "en",
+        "summary": "PARIS — The European Union is bringing together defense firms across the continent to jointly develop corvettes and unmanned surface vessels designed to face threats encroaching on the bloc. Last month, on the showfloor of Euronaval – the world’s largest naval conference – the 27- country effort occupied a relatively tiny booth. The modest multi-million Euro investments, supported by the EU defense fund, reflected the fundamentals that the defense initiative wants to tackle in its effort to crea",
+        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/Untitled-December-15-2026-at-11.06.04-1.png",
+        "section": "nyheter"
+      },
       {
         "title": "Raytheon Eyes SPY-6 Integration on Japan’s Aegis and Non-Aegis Warships",
         "url": "https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships/",
@@ -194,26 +204,6 @@
         "section": "nyheter"
       },
       {
-        "title": "Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss",
-        "url": "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/",
-        "published": "2026-12-21T14:15:09Z",
-        "source": "Breaking Defense",
-        "language": "en",
-        "summary": "Nominees for the Army Chief of Staff, NORTHCOM and Navy Secretary were not included in the large vote.",
-        "image_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261217_DVIDS_zimmerman_helo_9399576-scaled-e1797528453881-1024x576.jpg",
-        "section": "nyheter"
-      },
-      {
-        "title": "Five stories that shaped naval discourse: 2026 in review",
-        "url": "https://breakingdefense.com/2026/12/five-stories-that-shaped-naval-discourse-2026-in-review/",
-        "published": "2026-12-21T14:00:00Z",
-        "source": "Breaking Defense",
-        "language": "en",
-        "summary": "These are the stories published this year that represent broader themes shaping naval warfare right now, and will continue to remain key issues in the new year.",
-        "image_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/05/9595353-scaled-e1778620056383-1024x577.jpg",
-        "section": "nyheter"
-      },
-      {
         "title": "‘Fulfill the Demands of Our Country’",
         "url": "https://news.usni.org/2026/12/18/fulfill-the-demands-of-our-country",
         "published": "2026-12-18T22:43:12Z",
@@ -271,16 +261,6 @@
         "language": "en",
         "summary": "Beijing flexed the aircraft that will compose its future carrier air wings at the country’s largest air show last week as the Chinese Navy works to rapidly expand and modernize its naval aviation capabilities. From Dec. 7 to Sunday, China’s defense industrial base and armed forces showcased their latest developments in military aviation at Air Show China 2026, also known as the Zhuhai Air Show. This year, the People’s Liberation Army Navy demonstrated its advances in warships and naval aviation.",
         "image_url": "https://news.usni.org/wp-content/uploads/2026/12/Screenshot-2026-12-16-123958.png",
-        "section": "nyheter"
-      },
-      {
-        "title": "MARAD Excludes Tankers Built, Repaired in Countries Under Arms Embargoes From Its Programs",
-        "url": "https://news.usni.org/2026/12/17/marad-excludes-tankers-built-repaired-in-countries-under-arms-embargoes-from-its-programs",
-        "published": "2026-12-17T18:14:32Z",
-        "source": "USNI News",
-        "language": "en",
-        "summary": "Tankers built or repaired in countries under an arms embargo will no longer be eligible for use by the U.S. Transportation Command in times of armed conflict or national emergencies, the Maritime Administration announced on Monday.  Ships constructed in a country or by entities under an arms embargo by the U.S. are prohibited from enrolling in MARAD’s voluntary tanker agreement, emergency preparedness program or the tanker security program. A voluntary tanker agreement – or VTA – is an agreement",
-        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/9360828-scaled.jpg",
         "section": "nyheter"
       }
     ],

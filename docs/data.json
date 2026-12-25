@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T18:34:11Z",
-  "next_update_utc": "04:00 UTC (tomorrow)",
+  "generated_at": "2026-12-25T11:12:44Z",
+  "next_update_utc": "12:00 UTC",
   "sections": {
     "nyheter": [
       {
@@ -164,16 +164,6 @@
         "section": "nyheter"
       },
       {
-        "title": "Fairbanks Morse Defense’s Truflo Marine Signs MOU with Babcock to Enhance Support for Fleet Availability",
-        "url": "https://www.navalnews.com/naval-news/2026/12/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock-to-enhance-support-for-fleet-availability/",
-        "published": "2026-12-21T21:03:42Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "Fairbanks Morse Defense's Truflo Marine and Babcock sign an MOU to strengthen naval supply chains, enhance UK fleet availability, and drive innovation.\nThe post Fairbanks Morse Defense&#8217;s Truflo Marine Signs MOU with Babcock to Enhance Support for Fleet Availability appeared first on Naval News.",
-        "image_url": "",
-        "section": "nyheter"
-      },
-      {
         "title": "Chinese Carrier Liaoning Wraps Record-Breaking Patrol",
         "url": "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol",
         "published": "2026-12-21T18:47:47Z",
@@ -191,16 +181,6 @@
         "language": "en",
         "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 21, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship. In Japan USS Tripoli (LHA-7) is in port in Sasebo, Japan. Aircraft carrier USS George Washington (CVN-73) is in port in Yokosuka, Japan. In Pearl Harbor, Hawaii USCGC Polar Star (WAGB-10) i",
         "image_url": "https://news.usni.org/wp-content/uploads/2026/12/FT_12_21_26_a.jpg",
-        "section": "nyheter"
-      },
-      {
-        "title": "American Rheinmetall, Turkish firm Desan offer competing frigate shipyard plans",
-        "url": "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership/",
-        "published": "2026-12-21T15:38:03Z",
-        "source": "Breaking Defense",
-        "language": "en",
-        "summary": "Rheinmetall unveiled the design for the frigate in August for a “procurement project” in North America.",
-        "image_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/08/Capture-decran-le-2026-08-03-a-16.54.25-1024x565.png",
         "section": "nyheter"
       },
       {
@@ -241,26 +221,6 @@
         "language": "en",
         "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week.  In Yokosuka, Japan U.S. Navy ships returned to their homeport of Commander Fleet Activities Yokosuka (CFAY) this week following patrols to the Middle East. Aircraft carrier USS George Washington (CVN-73) returned on Saturday to Yokosuka, following a seven-month patrol to U.S. 7th and 5th fleets, reported USNI News. Following its return, the carrier conducted an all-hands call on Friday. A",
         "image_url": "https://news.usni.org/wp-content/uploads/2026/12/10167033-scaled.jpg",
-        "section": "nyheter"
-      },
-      {
-        "title": "Amphib USS Arlington in HII Newport News Dry Dock for Unplanned Repair",
-        "url": "https://news.usni.org/2026/12/17/amphib-uss-arlington-in-hii-newport-news-dry-dock-for-unplanned-repair",
-        "published": "2026-12-17T22:13:39Z",
-        "source": "USNI News",
-        "language": "en",
-        "summary": "An amphibious warship set to deploy in the next few months is in a Newport News, Va., dry dock for an unplanned repair, USNI News has learned. USS Arlington (LPD-24) entered Dry Dock #2 at HII Newport News Shipbuilding, Va., on Thursday after being escorted by tugs from Naval Station Norfolk, according to regional ship spotters. The Navy confirmed the 25,000-ton amphib required repairs but would not specify the issues with Arlington when contacted by USNI News on Thursday. “USS Arlington (LPD-24",
-        "image_url": "https://news.usni.org/wp-content/uploads/2025/10/USSArlington-Pierside-scaled.jpg",
-        "section": "nyheter"
-      },
-      {
-        "title": "PLAN’s New Carrier Air Wing Puts on Show for Beijing",
-        "url": "https://news.usni.org/2026/12/17/plans-new-carrier-air-wing-puts-on-show-for-beijing",
-        "published": "2026-12-17T21:41:47Z",
-        "source": "USNI News",
-        "language": "en",
-        "summary": "Beijing flexed the aircraft that will compose its future carrier air wings at the country’s largest air show last week as the Chinese Navy works to rapidly expand and modernize its naval aviation capabilities. From Dec. 7 to Sunday, China’s defense industrial base and armed forces showcased their latest developments in military aviation at Air Show China 2026, also known as the Zhuhai Air Show. This year, the People’s Liberation Army Navy demonstrated its advances in warships and naval aviation.",
-        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/Screenshot-2026-12-16-123958.png",
         "section": "nyheter"
       }
     ],
@@ -407,6 +367,16 @@
       }
     ],
     "rov_teknologi": [
+      {
+        "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+        "url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+        "published": "2026-12-25T10:36:14Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "Japan's FY2027 draft defense budget reaches a record ¥13.39T ($82.7B), funding VLS submarine plans, hypersonic missile R&#038;D, and three new JMSDF ships.\nThe post Japan Approves Record Draft Defense Budget with VLS Submarine Plans appeared first on Naval News.",
+        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/hypersonic-missile.jpg",
+        "section": "rov_teknologi"
+      },
       {
         "title": "Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter",
         "url": "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter/",

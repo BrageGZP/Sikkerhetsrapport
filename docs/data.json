@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-25T11:12:44Z",
-  "next_update_utc": "12:00 UTC",
+  "generated_at": "2026-12-25T18:35:19Z",
+  "next_update_utc": "04:00 UTC (tomorrow)",
   "sections": {
     "nyheter": [
+      {
+        "title": "USNI News 2026 Dateline Tracker",
+        "url": "https://news.usni.org/2026/12/25/usni-news-2026-dateline-tracker",
+        "published": "2026-12-25T14:54:28Z",
+        "source": "USNI News",
+        "language": "en",
+        "summary": "These are the approximate locations of stories written by USNI News staff writers and contributors throughout the world in 2026.  At the Pentagon USNI News sat down with Navy leadership and attended press briefings at the Pentagon on multiple occasions in 2026. Coverage included how the military was weighing moving ships through the Strait of Hormuz and Caudle’s ideas for new ship formations.  In one of Caudle’s first interviews as CNO, he told USNI News he is crafting a plan for formations beyo",
+        "image_url": "https://news.usni.org/wp-content/uploads/2025/05/230515-D-KY598-1341-1-scaled.jpeg",
+        "section": "nyheter"
+      },
+      {
+        "title": "USNI News Western Pacific Pulse: Dec. 25, 2026",
+        "url": "https://news.usni.org/2026/12/25/usni-news-western-pacific-pulse-dec-25-2026",
+        "published": "2026-12-25T14:44:39Z",
+        "source": "USNI News",
+        "language": "en",
+        "summary": "﻿ The following is a summary of major ship movements and exercises in the Western Pacific over the last week.  In Thailand The Boxer Amphibious Ready Group arrived on Monday in Map Ta Phut and the Sattahip naval area, Thailand, for a scheduled port visit.  The Boxer ARG includes amphibious assault ship USS Boxer (LHD-4), amphibious transport dock USS Portland (LPD-27) and amphibious dock landing ship USS Comstock (LSD-45), and the embarked 11th Marine Expeditionary Unit.  The Boxer ARG and 11th ",
+        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/10171306-1-scaled.jpg",
+        "section": "nyheter"
+      },
       {
         "title": "EU Funds Continental Development for Corvettes, Unmanned Surface Vessels",
         "url": "https://news.usni.org/2026/12/24/eu-funds-continental-development-for-corvettes-unmanned-surface-vessels",
@@ -211,16 +231,6 @@
         "language": "en",
         "summary": "The future USS Arkansas (SSN-800) delivered to the U.S. Navy on Friday, three years behind its original delivery schedule, according to Navy documents. HII’s Newport News Shipbuilding division in Virginia handed over the newest attack sub. The delivery follows builder’s trials earlier this month. “We told the Navy we would deliver Arkansas before the end of the year and our shipbuilders met that commitment,” said Bryan Caccavale, NNS vice president of program management, in an HII news release. ",
         "image_url": "https://news.usni.org/wp-content/uploads/2026/12/DCS_26_262_83_cc4d21f042.jpeg",
-        "section": "nyheter"
-      },
-      {
-        "title": "USNI News Western Pacific Pulse: Dec. 18, 2026",
-        "url": "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026",
-        "published": "2026-12-18T17:33:02Z",
-        "source": "USNI News",
-        "language": "en",
-        "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week.  In Yokosuka, Japan U.S. Navy ships returned to their homeport of Commander Fleet Activities Yokosuka (CFAY) this week following patrols to the Middle East. Aircraft carrier USS George Washington (CVN-73) returned on Saturday to Yokosuka, following a seven-month patrol to U.S. 7th and 5th fleets, reported USNI News. Following its return, the carrier conducted an all-hands call on Friday. A",
-        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/10167033-scaled.jpg",
         "section": "nyheter"
       }
     ],

@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-29T11:48:25Z",
-  "next_update_utc": "12:00 UTC",
+  "generated_at": "2026-12-29T19:48:30Z",
+  "next_update_utc": "04:00 UTC (tomorrow)",
   "sections": {
     "nyheter": [
+      {
+        "title": "European navies expand drone fleets and autonomous units: 2027 preview",
+        "url": "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/",
+        "published": "2026-12-29T17:00:00Z",
+        "source": "Breaking Defense",
+        "language": "en",
+        "summary": "Throughout 2026, many European Navies outlined a hybrid strategy to pair uncrewed assets with traditional manned warships, with naval drones seen as a force multiplier, not a replacement. This is expected to be formalized in a number of ways in the upcoming calendar year.",
+        "image_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/03/260313_kraken_usvs_HANDOUT.png",
+        "section": "nyheter"
+      },
+      {
+        "title": "Top 2026 USNI News Stories",
+        "url": "https://news.usni.org/2026/12/29/top-2026-usni-news-stories",
+        "published": "2026-12-29T16:07:04Z",
+        "source": "USNI News",
+        "language": "en",
+        "summary": "From the South China Sea to the Caribbean, from the U.S. offensive against Iran to North Korea’s naval advancements, from confirmation hearings to command reliefs – USNI News published more than 900 stories in 2026. The year&#8217;s most notable coverage includes the capture of Venezuelan President Nicolás Maduro, historic deployments to the Middle East and the international frigate competition. USNI News followed logistics challenges in the Arabian Sea, the impacts of dueling blockades on comme",
+        "image_url": "",
+        "section": "nyheter"
+      },
       {
         "title": "Denmark Orders Two ReconCraft Combatant Craft Medium Boats",
         "url": "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/",
@@ -152,36 +172,6 @@
         "summary": "DESAN and ECR signed an MoU to pursue a US Navy frigate contract, proposing to build the first two ships in Türkiye before moving work to the US.\nThe post Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract appeared first on Naval News.",
         "image_url": "",
         "section": "nyheter"
-      },
-      {
-        "title": "Taiwanese Frigate Displays New Domestic Vertical Launching System",
-        "url": "https://news.usni.org/2026/12/22/taiwanese-frigate-displays-new-domestic-vertical-launching-system",
-        "published": "2026-12-22T18:08:36Z",
-        "source": "USNI News",
-        "language": "en",
-        "summary": "Taipei has equipped its first frigate with a domestically-designed vertical launching system in the Taiwanese Navy’s most significant air defense development in decades. The Republic of China’s Navy’s Kang Ding-class frigate ROCS Chen De (PFG-1208) received eight Hua Yang VLS following a refit earlier this year. A picture in the 2027 ROC Armed Forces Image Calendar for the month of October highlights the frigate’s new armament. These domestically-made missile cells replace a RIM-72C Sea Chaparra",
-        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/Screenshot-2026-12-21-103520.png",
-        "section": "nyheter"
-      },
-      {
-        "title": "Seven Killed in Three U.S. Strikes on Alleged Drug Boats",
-        "url": "https://news.usni.org/2026/12/22/seven-killed-in-three-u-s-strikes-on-alleged-drug-boats",
-        "published": "2026-12-22T17:20:08Z",
-        "source": "USNI News",
-        "language": "en",
-        "summary": "U.S. forces with U.S. Southern Command’s Joint Task Force Western Hemisphere struck three alleged drug boats last week, killing a total of seven people. SOUTHCOM announced strikes on Thursday, Friday and Saturday on social media site X. Thursday’s strike in the Caribbean killed three people. Friday’s strike, on a boat in the Eastern Pacific, left three survivors, who were rescued by the U.S. Coast Guard, according to The Wall Street Journal. Saturday’s strike in the Caribbean killed four people.",
-        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-11.52.33-AM.png",
-        "section": "nyheter"
-      },
-      {
-        "title": "GAO Report on Navy Submarine Construction",
-        "url": "https://news.usni.org/2026/12/22/gao-report-on-navy-submarine-construction",
-        "published": "2026-12-22T14:31:24Z",
-        "source": "USNI News",
-        "language": "en",
-        "summary": "The following is the Dec. 20, 2026, Government Accountability Office Report, Navy Submarine Construction Programs: Persistent Challenges Hinder Progress. From the report The Big Picture The Navy expects to spend more than $276 billion to acquire Columbia class ballistic missile submarines and Virginia class attack submarines. The Navy has a goal of constructing one Columbia class submarine and two Virginia class submarines per year by 2031, a substantial increase over current construction. The C",
-        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-9.26.07-AM.png",
-        "section": "nyheter"
       }
     ],
     "regelverk": [
@@ -317,6 +307,26 @@
       }
     ],
     "rov_teknologi": [
+      {
+        "title": "Japanese Cabinet Approves Record $82 Billion Defense Budget Proposal",
+        "url": "https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal",
+        "published": "2026-12-29T19:34:35Z",
+        "source": "USNI News",
+        "language": "en",
+        "summary": "Japan’s Cabinet approved a record 13.39 trillion yen ($82.2 billion) defense budget proposal for Fiscal Year 2027, which in Japan runs from Apr. 1 to Mar. 31, on Friday. The budget covers the first year of the five-year Defense Buildup Program approved on Dec. 18, which plans a total defense spending of 66.3 trillion yen ($407 billion). “We are accumulating the necessary funds to build a defense force that continuously evolves by anticipating changes in future warfare tactics and constantly inco",
+        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-2.26.32-PM.png",
+        "section": "rov_teknologi"
+      },
+      {
+        "title": "Navy gears up to advance MUSV integration with rest of the fleet: 2027 preview",
+        "url": "https://breakingdefense.com/2026/12/navy-gears-up-to-advance-musv-integration-with-rest-of-the-fleet-2027-preview/",
+        "published": "2026-12-29T14:00:00Z",
+        "source": "Breaking Defense",
+        "language": "en",
+        "summary": "Navy leaders are predicting that 2027 will prove pivotal in integrating unmanned systems with the rest of the fleet.",
+        "image_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/06/SeahawkMUSV-scaled-e1780512841630-1024x577.jpg",
+        "section": "rov_teknologi"
+      },
       {
         "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
         "url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",

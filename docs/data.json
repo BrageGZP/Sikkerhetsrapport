@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-30T11:24:34Z",
-  "next_update_utc": "12:00 UTC",
+  "generated_at": "2026-12-30T19:18:02Z",
+  "next_update_utc": "04:00 UTC (tomorrow)",
   "sections": {
     "nyheter": [
+      {
+        "title": "Inside the Navy’s New Expeditionary Forces Command",
+        "url": "https://news.usni.org/2026/12/30/inside-the-navys-new-expeditionary-forces-command",
+        "published": "2026-12-30T17:38:20Z",
+        "source": "USNI News",
+        "language": "en",
+        "summary": "",
+        "image_url": "",
+        "section": "nyheter"
+      },
+      {
+        "title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
+        "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
+        "published": "2026-12-30T15:59:38Z",
+        "source": "Naval News",
+        "language": "en",
+        "summary": "The US Navy has sought industry input on Silent Anvil (SAA-LT), a 250 lb-class air-launched standoff ASW glide weapon for manned and unmanned aircraft.\nThe post US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery appeared first on Naval News.",
+        "image_url": "https://www.navalnews.com/wp-content/uploads/2025/07/An-artists-rendering-depicts-a-High-Altitude-Anti-Submarine-Warfare-Weapon-Capability-or-HAAWC-in-flight-Boeing-image-scaled.jpg",
+        "section": "nyheter"
+      },
+      {
+        "title": "Europe’s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses",
+        "url": "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/",
+        "published": "2026-12-30T13:12:17Z",
+        "source": "Defense News",
+        "language": "en",
+        "summary": "As Europe continued to spend record amounts on rearmament in 2026, the continent’s defense industry benefited, led by major primes as well as relative newcomers.",
+        "image_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2284522442.jpg",
+        "section": "nyheter"
+      },
       {
         "title": "European navies expand drone fleets and autonomous units: 2027 preview",
         "url": "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview/",
@@ -41,16 +71,6 @@
         "language": "en",
         "summary": "These are the approximate positions of the U.S. Navy&#8217;s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 28, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship. Total Battle Force Deployed Underway 288 (USS 230, USNS 58) 97 (USS 70, USNS 27) (46 FDNF, 51 Rotational) 51 (51 Deployed, 0 Local) In Japan USS Tripoli (LHA-7) is in port in Sasebo, ",
         "image_url": "https://news.usni.org/wp-content/uploads/2026/12/FT_12_28_26-1.jpg",
-        "section": "nyheter"
-      },
-      {
-        "title": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba",
-        "url": "https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/",
-        "published": "2026-12-28T18:29:36Z",
-        "source": "Defense News",
-        "language": "en",
-        "summary": "The Pentagon sent additional troops to defend Naval Station Guantanamo Bay ahead of Monday’s strikes against Cuba, Gen. Dan Caine confirmed Monday.",
-        "image_url": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-617722494.jpg",
         "section": "nyheter"
       },
       {
@@ -121,46 +141,6 @@
         "language": "en",
         "summary": "Raytheon tells Naval News SPY-6 could fit Japan’s Aegis and non-Aegis ships, including Mogami-class frigates, alongside a JPY 949M supplier investment.\nThe post Raytheon Eyes SPY-6 Integration on Japan’s Aegis and Non-Aegis Warships appeared first on Naval News.",
         "image_url": "https://www.youtube.com/embed/dLtIQkHlJxE",
-        "section": "nyheter"
-      },
-      {
-        "title": "A major weapons buildup and a blue wave: 2026 in review",
-        "url": "https://breakingdefense.com/2026/12/a-major-weapons-buildup-and-a-blue-wave-2026-in-review/",
-        "published": "2026-12-23T20:00:00Z",
-        "source": "Breaking Defense",
-        "language": "en",
-        "summary": "A look at some of the biggest stories in 2026 from the defense industry to the halls of Congress.",
-        "image_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/9541366-scaled-e1796067482309-1024x577.jpg",
-        "section": "nyheter"
-      },
-      {
-        "title": "Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate",
-        "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/",
-        "published": "2026-12-23T14:59:56Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "Fincantieri laid the keel of the second Italian Navy FREMM EVO frigate at Riva Trigoso; delivery is set for June 2030.\nThe post Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate appeared first on Naval News.",
-        "image_url": "https://www.youtube.com/embed/1uHOHpIZnGs",
-        "section": "nyheter"
-      },
-      {
-        "title": "Fincantieri Secures €40M EIB Loan for Shipbuilding Digitalisation",
-        "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-eib-digital-transformation-financing/",
-        "published": "2026-12-23T14:41:41Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "The European Investment Bank (EIB) and Fincantieri announce the signing of a €40 million financing agreement to accelerate digital transformation and technological innovation in the shipbuilding sector through the development of new digital solutions for increasingly smart, safe and efficient ships. EIB press release The agreement was signed by Gelsomina Vigliotti, Vice-President of the EIB, ...\nThe post Fincantieri Secures €40M EIB Loan for Shipbuilding Digitalisation appeared first on Naval Ne",
-        "image_url": "",
-        "section": "nyheter"
-      },
-      {
-        "title": "First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River",
-        "url": "https://www.navalnews.com/naval-news/2026/12/first-mq-25a-stingray-arrives-nas-patuxent-river/",
-        "published": "2026-12-23T12:13:00Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "An MQ-25A Stingray completed its first ferry flight to its primary test base on December 20, 2026, landing at Naval Air Station Patuxent River, Maryland. The arrival marks the first MQ-25A to reach the facility where the type is expected to complete core testing, underscoring the U.S. Navy’s push to field an unmanned carrier-based tanker ...\nThe post First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River appeared first on Naval News.",
-        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/9641126-scaled.jpg",
         "section": "nyheter"
       }
     ],
@@ -325,16 +305,6 @@
         "language": "en",
         "summary": "Japan's FY2027 draft defense budget reaches a record ¥13.39T ($82.7B), funding VLS submarine plans, hypersonic missile R&#038;D, and three new JMSDF ships.\nThe post Japan Approves Record Draft Defense Budget with VLS Submarine Plans appeared first on Naval News.",
         "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/hypersonic-missile.jpg",
-        "section": "rov_teknologi"
-      },
-      {
-        "title": "Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter",
-        "url": "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter/",
-        "published": "2026-12-23T08:50:06Z",
-        "source": "Naval News",
-        "language": "en",
-        "summary": "Intermarine and Leonardo signed an addendum for a sixth Italian Navy Next-Generation Coastal Minehunter (CNG-C), leaving two options under the 2024 deal.\nThe post Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter appeared first on Naval News.",
-        "image_url": "https://www.navalnews.com/wp-content/uploads/2026/12/CNG-C.jpg",
         "section": "rov_teknologi"
       }
     ]

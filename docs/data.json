@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-31T11:43:22Z",
-  "next_update_utc": "12:00 UTC",
+  "generated_at": "2026-12-31T19:42:41Z",
+  "next_update_utc": "04:00 UTC (tomorrow)",
   "sections": {
     "nyheter": [
+      {
+        "title": "Lockheed Martin Tests Ramjet Missile For Army Maritime Strike Program",
+        "url": "https://news.usni.org/2026/12/31/lockheed-martin-tests-ramjet-missile-for-army-maritime-strike-program",
+        "published": "2026-12-31T15:41:40Z",
+        "source": "USNI News",
+        "language": "en",
+        "summary": "Lockheed Martin held its first flight test for a ramjet-powered maritime strike Precision Strike Missile variant for a U.S. Army program that plans to hit ships out to 539 nautical miles.  The Point Mugu test earlier this month validated the launch of the missile from a M142 High Mobility Rocket Artillery System and its two-stage booster-to-ramjet propulsion, according to the defense prime’s announcement on Dec. 15. Lockheed Martin is working with L3Harris on the missile’s ramjet propulsion to e",
+        "image_url": "https://news.usni.org/wp-content/uploads/2026/10/PrSM-Flight-Test.jpg",
+        "section": "nyheter"
+      },
+      {
+        "title": "USNI News 2026: A Year in Photos",
+        "url": "https://news.usni.org/2026/12/31/usni-news-2026-a-year-in-photos",
+        "published": "2026-12-31T14:18:35Z",
+        "source": "USNI News",
+        "language": "en",
+        "summary": "From strike group departures to record-breaking fleet exercises off the East Coast to tank battles in the streets of Taiwan and amphibious assaults on the Turkish coast — these are our favorite photos USNI News staff and correspondents took in 2026. Homecomings and Departures USNI News was at the pier when USS George H.W. Bush (CVN-77) departed for the Middle East in March and for the return of USS San Antonio (LPD-17) in April from its split deployment to U.S. Southern Command. Ringside for the",
+        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/AM1A8914-scaled.jpg",
+        "section": "nyheter"
+      },
       {
         "title": "U.S. Marine Corps F-35B Loads LRASM in Japan",
         "url": "https://www.navalnews.com/naval-news/2026/12/u-s-marine-corps-f-35b-loads-lrasm-in-japan/",
@@ -141,16 +161,6 @@
         "language": "en",
         "summary": "﻿ The following is a summary of major ship movements and exercises in the Western Pacific over the last week.  In Thailand The Boxer Amphibious Ready Group arrived on Monday in Map Ta Phut and the Sattahip naval area, Thailand, for a scheduled port visit.  The Boxer ARG includes amphibious assault ship USS Boxer (LHD-4), amphibious transport dock USS Portland (LPD-27) and amphibious dock landing ship USS Comstock (LSD-45), and the embarked 11th Marine Expeditionary Unit.  The Boxer ARG and 11th ",
         "image_url": "https://news.usni.org/wp-content/uploads/2026/12/10171306-1-scaled.jpg",
-        "section": "nyheter"
-      },
-      {
-        "title": "EU Funds Continental Development for Corvettes, Unmanned Surface Vessels",
-        "url": "https://news.usni.org/2026/12/24/eu-funds-continental-development-for-corvettes-unmanned-surface-vessels",
-        "published": "2026-12-24T15:02:41Z",
-        "source": "USNI News",
-        "language": "en",
-        "summary": "PARIS — The European Union is bringing together defense firms across the continent to jointly develop corvettes and unmanned surface vessels designed to face threats encroaching on the bloc. Last month, on the showfloor of Euronaval – the world’s largest naval conference – the 27- country effort occupied a relatively tiny booth. The modest multi-million Euro investments, supported by the EU defense fund, reflected the fundamentals that the defense initiative wants to tackle in its effort to crea",
-        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/Untitled-December-15-2026-at-11.06.04-1.png",
         "section": "nyheter"
       }
     ],

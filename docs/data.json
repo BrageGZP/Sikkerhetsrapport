@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T19:42:41Z",
-  "next_update_utc": "04:00 UTC (tomorrow)",
+  "generated_at": "2027-01-01T11:57:00Z",
+  "next_update_utc": "12:00 UTC",
   "sections": {
     "nyheter": [
       {
@@ -284,19 +284,19 @@
         "summary": "Kystverket og SINTEF Ocean har inngått ein samarbeidsavtale der formålet er å dele kunnskap og...",
         "image_url": "",
         "section": "regelverk"
-      },
-      {
-        "title": "Har du husket avfallskvitteringen?",
-        "url": "https://www.kystverket.no/nyheter/har-du-husket-avfallskvitteringen/",
-        "published": "2026-11-02T09:50:14Z",
-        "source": "Kystverket.no",
-        "language": "no",
-        "summary": "På samme måte som andre virksomheter og mennesker, produserer skip avfall som må samles inn og...",
-        "image_url": "",
-        "section": "regelverk"
       }
     ],
     "rov_teknologi": [
+      {
+        "title": "Democrats take the defense budget reins: 2027 preview",
+        "url": "https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/",
+        "published": "2026-12-31T20:00:00Z",
+        "source": "Breaking Defense",
+        "language": "en",
+        "summary": "Democrats exceeded expectations in the 2026 midterms. Now they have to prove they can govern.",
+        "image_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261215_jeffries_pointing_GettyImages-2307376248-e1797360161585.jpg",
+        "section": "rov_teknologi"
+      },
       {
         "title": "Japanese Cabinet Approves Record $82 Billion Defense Budget Proposal",
         "url": "https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal",

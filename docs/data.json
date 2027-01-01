@@ -1,8 +1,18 @@
 {
-  "generated_at": "2027-01-01T11:57:00Z",
-  "next_update_utc": "12:00 UTC",
+  "generated_at": "2027-01-01T19:40:44Z",
+  "next_update_utc": "04:00 UTC (tomorrow)",
   "sections": {
     "nyheter": [
+      {
+        "title": "USNI News Western Pacific Pulse: Jan. 1, 2027",
+        "url": "https://news.usni.org/2027/01/01/usni-news-western-pacific-pulse-jan-1-2027",
+        "published": "2027-01-01T18:01:07Z",
+        "source": "USNI News",
+        "language": "en",
+        "summary": "﻿ The following is a summary of major ship movements and exercises in the Western Pacific over the last week.  In the South China Sea The Boxer Amphibious Ready Group is transiting the South China Sea. The Boxer ARG, which includes amphibious assault ship USS Boxer (LHD 4) alongside amphibious transport dock USS Portland (LPD 27) and amphibious dock landing ship USS Comstock (LSD 45), and embarked 11th Marine Expeditionary Unit, departed on Saturday from Map Ta Phut and the Sattahip naval distri",
+        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/10178200-1-scaled.jpg",
+        "section": "nyheter"
+      },
       {
         "title": "Lockheed Martin Tests Ramjet Missile For Army Maritime Strike Program",
         "url": "https://news.usni.org/2026/12/31/lockheed-martin-tests-ramjet-missile-for-army-maritime-strike-program",
@@ -141,26 +151,6 @@
         "language": "en",
         "summary": "Taiwan’s Hai Kun submarine (SS-711) conducted its first deep-submergence trial on December 24, 2026, after completing shallow-water tests, CSBC says.\nThe post Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial appeared first on Naval News.",
         "image_url": "https://www.navalnews.com/wp-content/uploads/2020/05/Chien-Lung-class-Hai-Hu-Sea-Tiger-SS-794-2.jpg",
-        "section": "nyheter"
-      },
-      {
-        "title": "USNI News 2026 Dateline Tracker",
-        "url": "https://news.usni.org/2026/12/25/usni-news-2026-dateline-tracker",
-        "published": "2026-12-25T14:54:28Z",
-        "source": "USNI News",
-        "language": "en",
-        "summary": "These are the approximate locations of stories written by USNI News staff writers and contributors throughout the world in 2026.  At the Pentagon USNI News sat down with Navy leadership and attended press briefings at the Pentagon on multiple occasions in 2026. Coverage included how the military was weighing moving ships through the Strait of Hormuz and Caudle’s ideas for new ship formations.  In one of Caudle’s first interviews as CNO, he told USNI News he is crafting a plan for formations beyo",
-        "image_url": "https://news.usni.org/wp-content/uploads/2025/05/230515-D-KY598-1341-1-scaled.jpeg",
-        "section": "nyheter"
-      },
-      {
-        "title": "USNI News Western Pacific Pulse: Dec. 25, 2026",
-        "url": "https://news.usni.org/2026/12/25/usni-news-western-pacific-pulse-dec-25-2026",
-        "published": "2026-12-25T14:44:39Z",
-        "source": "USNI News",
-        "language": "en",
-        "summary": "﻿ The following is a summary of major ship movements and exercises in the Western Pacific over the last week.  In Thailand The Boxer Amphibious Ready Group arrived on Monday in Map Ta Phut and the Sattahip naval area, Thailand, for a scheduled port visit.  The Boxer ARG includes amphibious assault ship USS Boxer (LHD-4), amphibious transport dock USS Portland (LPD-27) and amphibious dock landing ship USS Comstock (LSD-45), and the embarked 11th Marine Expeditionary Unit.  The Boxer ARG and 11th ",
-        "image_url": "https://news.usni.org/wp-content/uploads/2026/12/10171306-1-scaled.jpg",
         "section": "nyheter"
       }
     ],
